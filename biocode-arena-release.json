@@ -1,0 +1,20 @@
+{
+  "artifact_hash_scheme": "tree-v2-executable",
+  "artifact_sha256": "cdd8cf67f2d26e602af9ff30b65a9d0fab458a80684cf509d1b9bcec11c8ae25",
+  "bench": "phylo",
+  "provenance": {
+    "backend": "claude",
+    "cli_version": "2.1.354 (Claude Code)",
+    "context": "none",
+    "development_id": "20261221T125820342418_phylo_claude_agent",
+    "development_returncode": 0,
+    "development_status": "ok",
+    "harness_sha256": "9c9fa38b5f83cb13f34c0b4d76f4d3206a40f88939b1c682d704d51a0e15c723",
+    "mode": "agent",
+    "model": "claude-opus-5-6",
+    "prompt_sha256": "9d77f06dbefbf900c97e8e3a50a752172dc2521976ebd208e90f845a3dd9fdab",
+    "reasoning_effort": "xhigh"
+  },
+  "schema_version": 1,
+  "software": "Cladeweave"
+}
